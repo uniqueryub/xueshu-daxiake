@@ -1,0 +1,108 @@
+<svg viewBox="0 0 800 1130" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <clipPath id="topclip"><rect x="0" y="0" width="800" height="560" rx="0"/></clipPath>
+  </defs>
+
+  <!-- Background -->
+  <rect x="0" y="0" width="800" height="1130" fill="#0D2B2B"/>
+
+  <!-- Top decorative circle -->
+  <circle cx="680" cy="120" r="260" fill="#153A3A"/>
+  <circle cx="680" cy="120" r="180" fill="#1A4444"/>
+
+  <!-- Accent left bar -->
+  <rect x="0" y="0" width="10" height="1130" fill="#1D9E75"/>
+
+  <!-- Badge -->
+  <rect x="50" y="55" width="220" height="38" rx="6" fill="#1D9E75"/>
+  <text x="160" y="79" font-family="Georgia, serif" font-size="15" fill="#FFFFFF" font-weight="bold" text-anchor="middle">OpenClaw · 学术龙虾赛道</text>
+
+  <!-- Main title -->
+  <text x="50" y="195" font-family="Georgia, serif" font-size="92" fill="#FFFFFF" font-weight="bold">学术</text>
+  <text x="50" y="295" font-family="Georgia, serif" font-size="92" fill="#1D9E75" font-weight="bold">大虾客</text>
+
+  <!-- Tagline -->
+  <text x="50" y="355" font-family="sans-serif" font-size="22" fill="#A8DEC8">让龙虾把一百篇文献变成一篇综述</text>
+
+  <!-- Divider -->
+  <rect x="50" y="378" width="500" height="2" fill="#2A5A4A"/>
+
+  <!-- Sub tagline -->
+  <text x="50" y="410" font-family="sans-serif" font-size="15" fill="#7A9A90">AI 驱动的科研文献精读 · 聚类 · 综述生成平台</text>
+  <text x="50" y="432" font-family="sans-serif" font-size="15" fill="#7A9A90">面向研究生与博士生</text>
+
+  <!-- Shrimp emoji area -->
+  <text x="680" y="180" font-size="110" text-anchor="middle">🦐</text>
+
+  <!-- Section: 3 step cards -->
+  <text x="50" y="500" font-family="sans-serif" font-size="14" fill="#1D9E75" font-weight="bold" letter-spacing="2">CORE WORKFLOW</text>
+
+  <!-- Card 1 -->
+  <rect x="50" y="520" width="215" height="130" rx="8" fill="#193535"/>
+  <rect x="50" y="520" width="8" height="130" fill="#1D9E75" rx="2"/>
+  <text x="75" y="552" font-family="sans-serif" font-size="11" fill="#1D9E75" font-weight="bold">STEP 01</text>
+  <text x="75" y="578" font-family="Georgia,serif" font-size="20" fill="#FFFFFF" font-weight="bold">智能精读</text>
+  <text x="75" y="604" font-family="sans-serif" font-size="12" fill="#A8DEC8">自动提取研究问题</text>
+  <text x="75" y="622" font-family="sans-serif" font-size="12" fill="#A8DEC8">方法论 · 核心结论</text>
+  <text x="75" y="640" font-family="sans-serif" font-size="12" fill="#A8DEC8">支持 100+ 篇批量处理</text>
+
+  <!-- Arrow 1 -->
+  <text x="282" y="592" font-size="22" fill="#1D9E75" text-anchor="middle">→</text>
+
+  <!-- Card 2 -->
+  <rect x="297" y="520" width="215" height="130" rx="8" fill="#193535"/>
+  <rect x="297" y="520" width="8" height="130" fill="#0F7A5A" rx="2"/>
+  <text x="322" y="552" font-family="sans-serif" font-size="11" fill="#1D9E75" font-weight="bold">STEP 02</text>
+  <text x="322" y="578" font-family="Georgia,serif" font-size="20" fill="#FFFFFF" font-weight="bold">主题聚类</text>
+  <text x="322" y="604" font-family="sans-serif" font-size="12" fill="#A8DEC8">语义向量聚类</text>
+  <text x="322" y="622" font-family="sans-serif" font-size="12" fill="#A8DEC8">识别研究脉络争议</text>
+  <text x="322" y="640" font-family="sans-serif" font-size="12" fill="#A8DEC8">知识图谱可视化</text>
+
+  <!-- Arrow 2 -->
+  <text x="529" y="592" font-size="22" fill="#1D9E75" text-anchor="middle">→</text>
+
+  <!-- Card 3 -->
+  <rect x="544" y="520" width="215" height="130" rx="8" fill="#193535"/>
+  <rect x="544" y="520" width="8" height="130" fill="#0A5A42" rx="2"/>
+  <text x="569" y="552" font-family="sans-serif" font-size="11" fill="#1D9E75" font-weight="bold">STEP 03</text>
+  <text x="569" y="578" font-family="Georgia,serif" font-size="20" fill="#FFFFFF" font-weight="bold">综述生成</text>
+  <text x="569" y="604" font-family="sans-serif" font-size="12" fill="#A8DEC8">结构化草稿输出</text>
+  <text x="569" y="622" font-family="sans-serif" font-size="12" fill="#A8DEC8">参考文献自动整理</text>
+  <text x="569" y="640" font-family="sans-serif" font-size="12" fill="#A8DEC8">导出 Word / Markdown</text>
+
+  <!-- Section: metrics -->
+  <text x="50" y="710" font-family="sans-serif" font-size="14" fill="#1D9E75" font-weight="bold" letter-spacing="2">IMPACT METRICS</text>
+  <rect x="50" y="726" width="700" height="2" fill="#2A5A4A"/>
+
+  <!-- Metric 1 -->
+  <text x="175" y="800" font-family="Georgia,serif" font-size="56" fill="#1D9E75" font-weight="bold" text-anchor="middle">30</text>
+  <text x="175" y="828" font-family="sans-serif" font-size="13" fill="#FFFFFF" text-anchor="middle">分钟</text>
+  <text x="175" y="850" font-family="sans-serif" font-size="12" fill="#7A9A90" text-anchor="middle">100篇文献梳理</text>
+
+  <!-- Divider vert -->
+  <rect x="332" y="740" width="1" height="130" fill="#2A5A4A"/>
+
+  <!-- Metric 2 -->
+  <text x="400" y="800" font-family="Georgia,serif" font-size="56" fill="#1D9E75" font-weight="bold" text-anchor="middle">3</text>
+  <text x="400" y="828" font-family="sans-serif" font-size="13" fill="#FFFFFF" text-anchor="middle">步全自动</text>
+  <text x="400" y="850" font-family="sans-serif" font-size="12" fill="#7A9A90" text-anchor="middle">精读·聚类·生成</text>
+
+  <!-- Divider vert -->
+  <rect x="468" y="740" width="1" height="130" fill="#2A5A4A"/>
+
+  <!-- Metric 3 -->
+  <text x="625" y="800" font-family="Georgia,serif" font-size="38" fill="#1D9E75" font-weight="bold" text-anchor="middle">中/英</text>
+  <text x="625" y="832" font-family="sans-serif" font-size="13" fill="#FFFFFF" text-anchor="middle">双语支持</text>
+  <text x="625" y="854" font-family="sans-serif" font-size="12" fill="#7A9A90" text-anchor="middle">中英文混合文献库</text>
+
+  <!-- Who is it for -->
+  <rect x="50" y="900" width="700" height="100" rx="10" fill="#193535"/>
+  <text x="400" y="935" font-family="sans-serif" font-size="13" fill="#7A9A90" text-anchor="middle">适用人群</text>
+  <text x="400" y="965" font-family="Georgia,serif" font-size="20" fill="#FFFFFF" text-anchor="middle" font-weight="bold">研究生 · 博士生 · 科研工作者</text>
+  <text x="400" y="990" font-family="sans-serif" font-size="13" fill="#A8DEC8" text-anchor="middle">理工科 · 医学 · 社会科学 · 人文</text>
+
+  <!-- Bottom bar -->
+  <rect x="0" y="1090" width="800" height="40" fill="#091A1A"/>
+  <text x="400" y="1115" font-family="sans-serif" font-size="12" fill="#3A5A50" text-anchor="middle">OpenClaw 2025 · 学术大虾客 · 让龙虾把一百篇文献变成一篇综述</text>
+  <rect x="10" y="1090" width="10" height="40" fill="#1D9E75"/>
+</svg>
